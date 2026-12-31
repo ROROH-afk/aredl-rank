@@ -1,0 +1,9 @@
+{
+    "geode": "6.0.0",
+    "gd": { "win": "2.2091" },
+    "version": "v1.0.0",
+    "id": "perso.aredl-rank",
+    "name": "AREDL Rank",
+    "developer": "perso",
+    "description": "Affiche le rang AREDL dans le menu d'un niveau."
+}
